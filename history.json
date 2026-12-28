@@ -3,6 +3,18 @@
     "name": "ЦОПП Регистрация",
     "checks": [
       {
+        "timestamp": "2026-12-28 00:00:35 UTC",
+        "status": "UP",
+        "nodes": {
+          "de1.node.check-host.net": "OK",
+          "ru1.node.check-host.net": "OK",
+          "ru2.node.check-host.net": "OK",
+          "sg1.node.check-host.net": "OK",
+          "us1.node.check-host.net": "OK"
+        },
+        "report_link": "https://check-host.net/check-report/640ab8ackc5c"
+      },
+      {
         "timestamp": "2026-12-27 20:10:42 UTC",
         "status": "UP",
         "nodes": {
@@ -1121,12 +1133,6 @@
           "us1.node.check-host.net": "OK"
         },
         "report_link": "https://check-host.net/check-report/5a68b799k2ec"
-      },
-      {
-        "timestamp": "2026-11-24 06:30:53 UTC",
-        "status": "DOWN",
-        "nodes": {},
-        "report_link": "https://check-host.net/check-report/5a4583f8kd18"
       }
     ],
     "consecutive_fails": 0,
